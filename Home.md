@@ -1,0 +1,1 @@
+Пример работы программы: https://youtu.be/2lInUSeFuo8
